@@ -1,4 +1,4 @@
-UMLetino was used for designing the UML diagrams. You can access UMLetino [here](http://www.umlet.com/umletino/umletino.html).
+UMLetino was used for designing the UML diagrams. You can access UMLetino [here](http://www.umlet.com/umletino/umletino.html) to open the .uxf files.
 
 ## Part 2
 
