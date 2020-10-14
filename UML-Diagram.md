@@ -1,3 +1,5 @@
+UMLetino was used for designing the UML diagrams. You can access UMLetino [here](http://www.umlet.com/umletino/umletino.html).
+
 ## Part 2
 
 ![](https://github.com/CMPUT301F20T14/BookBox/blob/master/uml_part_2.png?raw=true)
