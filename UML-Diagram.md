@@ -2,7 +2,7 @@ UMLetino was used for designing the UML diagrams. You can access UMLetino [here]
 
 ## Part 2
 
-![](https://github.com/CMPUT301F20T14/BookBox/blob/master/Part%202%20Checkpoint/UML%20Diagram/uml_part_2.png?raw=true)
+![uml_part_2](https://github.com/CMPUT301F20T14/BookBox/blob/master/Part%202%20Checkpoint/UML%20Diagram/uml_part_2.png)
 
 The important model classes are User, Book and Request.
 
