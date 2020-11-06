@@ -1,6 +1,6 @@
-Hameem
-Carter
-Olivier
-Nicholas
-Faiyaz
-Alex
+* Hameem (withdrawn)
+* Carter
+* Olivier
+* Nicholas
+* Faiyaz
+* Alex
