@@ -2,7 +2,7 @@
 * [Product Backlog](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/product_backlog.pdf)
 * [Release Planning](https://github.com/CMPUT301F20T14/BookBox/wiki/Release-planning)
 * [Sprint Backlog](https://github.com/CMPUT301F20T14/BookBox/wiki/Sprint-Backlog)
-* [Team](https://github.com/CMPUT301F20T14/BookBox/wiki/Team-Members)
+* [Development Team](https://github.com/CMPUT301F20T14/BookBox/wiki/Team-Members)
 * [UI Mockup](https://github.com/CMPUT301F20T14/BookBox/blob/master/Part%202%20Checkpoint/UI%20Mockup/interface-mockup.pdf)
 * [UI Storyboard](https://github.com/CMPUT301F20T14/BookBox/wiki/UI-Storyboard)
 * [UML Diagram](https://github.com/CMPUT301F20T14/BookBox/wiki/UML-Diagram)
