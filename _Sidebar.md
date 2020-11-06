@@ -7,3 +7,4 @@
 * [UI Storyboard](https://github.com/CMPUT301F20T14/BookBox/wiki/UI-Storyboard)
 * [UML Diagram](https://github.com/CMPUT301F20T14/BookBox/wiki/UML-Diagram)
 * [User Stories (from eclass)](https://github.com/CMPUT301F20T14/BookBox/wiki/User-story-rationale-(from-eclass))
+* [Javadoc](https://github.com/CMPUT301F20T14/BookBox/tree/master/javadoc)
