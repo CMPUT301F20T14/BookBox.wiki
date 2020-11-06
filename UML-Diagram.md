@@ -27,3 +27,6 @@ The important model classes are User, Book and Request.
 * Request knows to whom the request was made.
 * Request knows whether it is accepted.
 * Request knows a location specified by owner in case request is accepted.
+
+## Part 3
+![UML Part 3](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/uml_part_3.png)
