@@ -1,3 +1,7 @@
+# User stories
+
+You can access the product backlog [here](doc/product_backlog.pdf)
+
 ## Books
 
 ### US 01.01.01
