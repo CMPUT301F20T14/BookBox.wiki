@@ -1,4 +1,4 @@
-## Part 2
+## Part 2 & 3
 
 ![](https://github.com/CMPUT301F20T14/BookBox/blob/master/Part%202%20Checkpoint/UI%20Storyboard/basic_book_actions.png?raw=true)
 
