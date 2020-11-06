@@ -3,9 +3,8 @@ The UML was developed using [draw.io](http://draw.io)
 ![UML Part 3](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/uml_part_3.png)
 
 
-UMLetino was used for designing the UML diagrams. You can access UMLetino [here](http://www.umlet.com/umletino/umletino.html) to open the .uxf files.
-
 ## Part 2
+UMLetino was used for designing the UML diagrams. You can access UMLetino [here](http://www.umlet.com/umletino/umletino.html) to open the .uxf files.
 
 ![uml_part_2](https://github.com/CMPUT301F20T14/BookBox/blob/master/Part%202%20Checkpoint/UML%20Diagram/uml_part_2.png)
 
