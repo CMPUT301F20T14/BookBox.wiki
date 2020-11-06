@@ -1,6 +1,6 @@
 # User stories
 
-You can access the product backlog [here](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/product_backlog.pdf)
+You can access the product backlog which contains the Risk level and the story point estimate for each of the user stories below using this [link](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/product_backlog.pdf).
 
 ## Books
 
