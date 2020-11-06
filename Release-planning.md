@@ -3,7 +3,7 @@
 ### Part 3
 Part 3 covers half of the user stories and consists of 2 sprints.
 
-* 
+* [release planning table](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/release_planning.pdf)
 
 ***
 ### Part 4
