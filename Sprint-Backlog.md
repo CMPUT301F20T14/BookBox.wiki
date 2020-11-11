@@ -1,6 +1,6 @@
 ## Part 3
 
-Please also see the release planning page.
+Please also see the release planning [page](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/release_planning.pdf).
 
 ### Sprint 1
 1. US 01.01.01 - Add book
