@@ -51,10 +51,10 @@
 ~~Story point: 2~~  
 ~~Risk: Low~~
 
-### US 02.03.01
-As an owner or borrower, I want to retrieve and show the profile of a presented username so that I see the profiles of other users.  
-Story point: 3  
-Risk: Low
+### ~~US 02.03.01~~
+~~As an owner or borrower, I want to retrieve and show the profile of a presented username so that I see the profiles of other users.~~  
+~~Story point: 3~~  
+~~Risk: Low~~
 
 ***
 
@@ -72,84 +72,84 @@ Risk: Low
 
 ***
 
-## Requesting
+## ~~Requesting~~
 
-### US 04.01.01
-As a borrower, I want to request a book that is not currently accepted or borrowed so that I alert the owner that I want to borrow that book.  
-Story point: 5  
-Risk: Medium
+### ~~US 04.01.01~~
+~~As a borrower, I want to request a book that is not currently accepted or borrowed so that I alert the owner that I want to borrow that book.~~  
+~~Story point: 5~~  
+~~Risk: Medium~~
 
 ### ~~US 04.02.01~~
 ~~As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status so that I know which books I haven’t been able to borrow yet.~~  
 ~~Story point: 3~~  
 ~~Risk: Low~~
 
-### US 04.03.01
-As an owner, I want to be notified of a request so that I know as soon as possible if someone wants to borrow one of my books.  
-Story point: 5  
-Risk: Medium
+### ~~US 04.03.01~~
+~~As an owner, I want to be notified of a request so that I know as soon as possible if someone wants to borrow one of my books.~~  
+~~Story point: 5~~  
+~~Risk: Medium~~
 
-### US 04.04.01
-As an owner, I want to view all the requests on one of my books so that I know who wants to borrow my book.  
-Story point: 1  
-Risk: Low
-
-***
-
-## Accepting
-
-US 05.01.01
-As an owner, I want to accept a request on one of my books so that I lend that book to some other user who requested it. (Any other requests on the book are declined.)  
-Story point: 1  
-Risk: Low
-
-### US 05.02.01
-As an owner, I want to decline a request on one of my books so that I notify the one who requested it that I don’t want to lend it to him/her.  
-Story point: 1  
-Risk: Low
-
-### US 05.03.01
-As a borrower, I want to be notified of an accepted request so that I can borrow the book as soon as possible.  
-Story point: 5  
-Risk: Medium
-
-### US 05.04.01
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I see all books I can proceed to borrow.  
-Story point: 1  
-Risk: Low
+### ~~US 04.04.01~~
+~~As an owner, I want to view all the requests on one of my books so that I know who wants to borrow my book.~~  
+~~Story point: 1~~  
+~~Risk: Low~~
 
 ***
 
-## Borrowing
+## ~~Accepting~~
 
-### US 06.01.01
-As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that I easily lend a book without manually entering the ISBN.  
-Story point: 8  
-Risk: High
+~~US 05.01.01~~
+~~As an owner, I want to accept a request on one of my books so that I lend that book to some other user who requested it. (Any other requests on the book are declined.)~~  
+~~Story point: 1~~  
+~~Risk: Low~~
 
-### US 06.02.01
-As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I easily borrow a book without manually entering the ISBN.  
-Story point: 8  
-Risk: High
+### ~~US 05.02.01~~
+~~As an owner, I want to decline a request on one of my books so that I notify the one who requested it that I don’t want to lend it to him/her.~~  
+~~Story point: 1~~  
+~~Risk: Low~~
 
-### US 06.03.01
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I see which books I was able to borrow.  
-Story point: 1  
-Risk: Low
+### ~~US 05.03.01~~
+~~As a borrower, I want to be notified of an accepted request so that I can borrow the book as soon as possible.~~  
+~~Story point: 5~~  
+~~Risk: Medium~~
+
+### ~~US 05.04.01~~
+~~As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I see all books I can proceed to borrow.~~  
+~~Story point: 1~~  
+~~Risk: Low~~
 
 ***
 
-## Returning
+## ~~Borrowing~~
 
-### US 07.01.01
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that I easily return a borrowed without manually entering the ISBN.  
-Story point: 8  
-Risk: High
+### ~~US 06.01.01~~
+~~As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that I easily lend a book without manually entering the ISBN.~~  
+~~Story point: 8~~  
+~~Risk: High~~
 
-### US 07.02.01
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that I easily receive a returned book without manually entering the ISBN.  
-Story point: 8  
-Risk: High
+### ~~US 06.02.01~~
+~~As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I easily borrow a book without manually entering the ISBN.~~  
+~~Story point: 8~~  
+~~Risk: High~~
+
+### ~~US 06.03.01~~
+~~As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I see which books I was able to borrow.~~  
+~~Story point: 1~~  
+~~Risk: Low~~
+
+***
+
+## ~~Returning~~
+
+### ~~US 07.01.01~~
+~~As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that I easily return a borrowed without manually entering the ISBN.~~  
+~~Story point: 8~~  
+~~Risk: High~~
+
+### ~~US 07.02.01~~
+~~As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that I easily receive a returned book without manually entering the ISBN.~~  
+~~Story point: 8~~  
+~~Risk: High~~
 
 ***
 
@@ -172,14 +172,14 @@ Risk: High
 
 ***
 
-## Location
+## ~~Location~~
 
-### US 09.01.01
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book so that the borrower knows where I want to hand over a requested book.  
-Story point: 13  
-Risk: High
+### ~~US 09.01.01~~
+~~As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book so that the borrower knows where I want to hand over a requested book.~~  
+~~Story point: 13~~  
+~~Risk: High~~
 
-### US 09.02.01
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing so that I know where to meet the owner to receive the book.  
-Story point: 13  
-Risk: High  
+### ~~US 09.02.01~~
+~~As a borrower, I want to view the geo location of where to receive a book I will be borrowing so that I know where to meet the owner to receive the book.~~  
+~~Story point: 13~~  
+~~Risk: High~~  
