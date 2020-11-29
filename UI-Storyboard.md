@@ -1,6 +1,38 @@
 ## Part 4
 
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/basic_book_actions.png)
 
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/misc.png)
+
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/notification.png)
+
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/photo_actions.png)
+
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/registration.png)
+
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/request.png)
+
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/returning.png)
+
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/scan_retrieve.png)
+
+***
+
+![](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/part_4_storyboards/searching.png)
 
 ***
 
