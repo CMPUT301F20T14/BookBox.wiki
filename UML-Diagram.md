@@ -1,3 +1,8 @@
+## Part 4
+The UML was developed using [draw.io](http://draw.io)
+![UML Part 3](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/uml_part_4.png)
+
+
 ## Part 3
 The UML was developed using [draw.io](http://draw.io)
 ![UML Part 3](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/uml_part_3.png)
