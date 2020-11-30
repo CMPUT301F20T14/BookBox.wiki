@@ -1,6 +1,79 @@
-## Part 3
+Please also see the release planning [page](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/release_planning.pdf)
 
-Please also see the release planning [page](https://github.com/CMPUT301F20T14/BookBox/blob/master/doc/release_planning.pdf).
+## Part 4
+
+### Sprint 1
+1. US 02.02.01 - Edit contact of profile
+    * Updated by Olivier and Carter
+
+2. US 04.03.01 - Notify of received request
+    * Worked on by Carter
+
+3. US 04.03.01 - View all requests on one of my books
+    * Worked on by Olivier
+
+4. US 05.01.01 - Accept request on my book
+    * Worked on by Olivier
+
+5. US 05.02.01 - Decline request on my book
+    * Worked on by Olivier
+
+***
+
+### Sprint 2
+
+1. US 02.02.01 - Edit contact info
+    * Updated by Carter and Olivier
+
+2. US 04.01.01 - Request book not accepted
+    * Worked on by Olivier, Alex and Nicholas
+
+3. US 09.01.01 - Specify geo location
+    * Worked on by Olivier
+
+4. US 09.02.01 - See geo location
+    * Worked on by Olivier
+
+5. Update appropriate user stories in sprint 1
+    * Worked on by Alex, Nicholas, Faiyaz and Carter
+
+***
+
+### Sprint 3
+1. US 02.03.01 - Retrieve user profiles
+    * Completed by Alex
+
+2. US 05.04.01 - View list of books that have been requested
+    * Worked on by Olivier and Faiyaz
+
+3. US 06.01.01 - Hand over book by scanning
+    * Worked on by Olivier and Alex
+
+4. US 06.02.01 - Receive accepted book by scanning
+    * Worked on by Olivier and Alex
+
+5. US 06.03.01 - View list of borrowing books
+    * Worked on by Alex
+
+6. US 07.01.01 - Return borrowed book by scanning
+    * Worked on by Nicholas
+
+7. US 07.02.01 - Receive returned book y scanning
+    * Worked on by Nicholas
+
+8. Update appropriate user stories in sprints 1 and 2
+    * Worked on by Nicholas, Faiyaz, Olivier, Alex and Carter
+
+***
+
+### Sprint 4
+
+1. Update appropriate user stories in sprints 1, 2 and 3
+    * Worked on by Faiyaz, Carter, Olivier, Nicholas and Alex
+
+***
+
+## Part 3
 
 ### Sprint 1
 1. US 01.01.01 - Add book
